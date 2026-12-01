@@ -20,6 +20,9 @@ import {
   MoveUpRight,
 } from 'lucide-react';
 import './style.css';
+import zahraPhoto from './images/zahra.png';
+
+const BASE_URL = import.meta.env.BASE_URL;
 
 /* =========================
    PORTFOLIO DATA
@@ -129,28 +132,28 @@ const certificateGroups = [
         title: 'Dicoding Certificate',
         issuer: 'Dicoding Indonesia',
         description: 'Certificate of learning and skill development through Dicoding.',
-        file: '/certificates/sertifikat-dicoding.pdf',
+        file: `${BASE_URL}certificates/sertifikat-dicoding.pdf`,
         type: 'COURSE',
       },
       {
         title: 'Body Language Training',
         issuer: 'BRIN',
         description: 'Training on body language and communication.',
-        file: '/certificates/Pelatihan-bahasa-tubuh-BRIN.pdf',
+        file: `${BASE_URL}certificates/Pelatihan-bahasa-tubuh-BRIN.pdf`,
         type: 'TRAINING',
       },
       {
         title: 'Scientific Poster Creation Training',
         issuer: 'BRIN',
         description: 'Training on creating and presenting scientific posters.',
-        file: '/certificates/pelatihan-membuat-poster-ilmiah.pdf',
+        file: `${BASE_URL}certificates/pelatihan-membuat-poster-ilmiah.pdf`,
         type: 'TRAINING',
       },
       {
         title: 'Presentation Technique Training',
         issuer: 'BRIN',
         description: 'Training to develop presentation skills and techniques.',
-        file: '/certificates/pelatihan-teknik-presentasi-BRIN.pdf',
+        file: `${BASE_URL}certificates/pelatihan-teknik-presentasi-BRIN.pdf`,
         type: 'TRAINING',
       },
     ],
@@ -164,49 +167,49 @@ const certificateGroups = [
         title: 'Court Proceedings Practice',
         issuer: 'Legal Practice / Court',
         description: 'Certificate related to practice in district court proceedings.',
-        file: '/certificates/praktik-acara-pengadilan-negeri.pdf',
+        file: `${BASE_URL}certificates/praktik-acara-pengadilan-negeri.pdf`,
         type: 'LEGAL PRACTICE',
       },
       {
         title: 'Cybercrime Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a seminar on cybercrime.',
-        file: '/certificates/seminar-cybercrime.pdf',
+        file: `${BASE_URL}certificates/seminar-cybercrime.pdf`,
         type: 'SEMINAR',
       },
       {
         title: 'Good Governance ASEAN Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a seminar discussing good governance in ASEAN.',
-        file: '/certificates/seminar-goodgoverasean.pdf',
+        file: `${BASE_URL}certificates/seminar-goodgoverasean.pdf`,
         type: 'SEMINAR',
       },
       {
         title: 'Certificate Authenticity Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a seminar related to certificate authenticity.',
-        file: '/certificates/seminar-keabsahansertifikat.pdf',
+        file: `${BASE_URL}certificates/seminar-keabsahansertifikat.pdf`,
         type: 'SEMINAR',
       },
       {
         title: 'National Religious Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a national seminar on religious topics.',
-        file: '/certificates/seminar-nasional-keagamaan.pdf',
+        file: `${BASE_URL}certificates/seminar-nasional-keagamaan.pdf`,
         type: 'SEMINAR',
       },
       {
         title: 'National Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a national seminar.',
-        file: '/certificates/seminar-nasional.pdf',
+        file: `${BASE_URL}certificates/seminar-nasional.pdf`,
         type: 'SEMINAR',
       },
       {
         title: 'Criminal Law Revitalization Seminar',
         issuer: 'Seminar Certificate',
         description: 'Participation in a seminar discussing criminal law revitalization.',
-        file: '/certificates/seminar-revitalisasi-hukum-pidana.pdf',
+        file: `${BASE_URL}certificates/seminar-revitalisasi-hukum-pidana.pdf`,
         type: 'SEMINAR',
       },
     ],
@@ -446,7 +449,7 @@ function App() {
                   Explore my work <ArrowRight size={16} />
                 </a>
 
-                <a href="/cv-zahra.pdf" className="hero-cv-link" download>
+                <a href={`${BASE_URL}cv-zahra.pdf`} className="hero-cv-link" download>
                   <Download size={15} />
                   Download CV
                 </a>
@@ -458,7 +461,7 @@ function App() {
 
               <div className="photo-frame">
                 <img
-                  src="/src/images/zahra.png"
+                  src={zahraPhoto}
                   alt="Portrait of Zahra Azizah"
                   className="hero-photo"
                 />
